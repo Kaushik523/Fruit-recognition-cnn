@@ -1,0 +1,10 @@
+Python Version: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+Python Executable: C:\Users\kkdka\AppData\Local\Programs\Python\Python312\python.exe
+Total RAM: 15.78 GB
+Free RAM: 3.47 GB
+Disk Total: 895.54 GB
+Disk Free: 94.53 GB
+TensorFlow: Failed to import: No module named 'tensorflow'
+GPU Available: False
+Keras: Not installed
+Pytest: Not installed

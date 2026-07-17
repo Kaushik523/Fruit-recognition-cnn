@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Large Datasets
+data/raw/
+data/processed/train/
+data/processed/val/
+data/processed/test/
+
+# Cache directories
+.cache/
+.kaggle/
+
+# Large Model Checkpoints
+models/*.keras
+!models/train_history.json
